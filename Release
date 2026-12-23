@@ -3,17 +3,17 @@ Label: Carplay Auto
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm64
+Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Nguon cai dat Carplay Auto
-Date: Wed, 23 Dec 2026 04:24:26 GMT
+Date: Wed, 23 Dec 2026 04:47:34 GMT
 MD5Sum:
- 101124d893f0659e6dae54d1563097ff 890 Packages
- 32a05181058fe6ae6866b6043a9f2b9b 591 Packages.gz
- aa31d496a785157cc7449953ac662ef4 668 Packages.bz2
- 9c85d6f24d013a88af1a6e6063462cb7 660 Packages.xz
+ 718b5f6c0ad72c0556c9a38aa8092672 1825 Packages
+ 2e2338130983c3301befafdd4a5557be 723 Packages.gz
+ 1757e3d4e98727c97986a9d5a9494306 907 Packages.bz2
+ d2743fb6ce580c46c33aad390473902f 772 Packages.xz
 SHA256:
- 6a3cc45791e66d3ba2e879eff67ccbd7a8e15d0fd0680aa9bd10e823621b175a 890 Packages
- cca48384eb820c42326058dc4aba1bdcf91d8b07fccc2800653c97be79bffeb3 591 Packages.gz
- 6716500aded0c16d92fff993776aa7ed46a2081e968f69705ce0e26c73be28f3 668 Packages.bz2
- 980be5b37261e68445ac41f09796ec95573c5104823c542b3c8c85181aabf02a 660 Packages.xz
+ d00990b61d2222f6281996840e3dd8448ce344233e22a962bc9f9a3bcc61c93d 1825 Packages
+ 7f541a6e004c637f895d90d62a8a6637dfa86f36eb980250819a8d1f39a30ba3 723 Packages.gz
+ dc0a4c5624e2888d59b410e1fbca89dc8575aba1a5157a6b6e8ac7b352078fdd 907 Packages.bz2
+ 5eac30852e15f2dd3d35bdb7e3502beffb7b79af49775461812d5a8e75485f61 772 Packages.xz
