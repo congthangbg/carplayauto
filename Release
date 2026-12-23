@@ -1,0 +1,19 @@
+Origin: Carplay Auto
+Label: Carplay Auto
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: Nguon cai dat Carplay Auto
+Date: Wed, 23 Dec 2026 04:24:26 GMT
+MD5Sum:
+ 101124d893f0659e6dae54d1563097ff 890 Packages
+ 32a05181058fe6ae6866b6043a9f2b9b 591 Packages.gz
+ aa31d496a785157cc7449953ac662ef4 668 Packages.bz2
+ 9c85d6f24d013a88af1a6e6063462cb7 660 Packages.xz
+SHA256:
+ 6a3cc45791e66d3ba2e879eff67ccbd7a8e15d0fd0680aa9bd10e823621b175a 890 Packages
+ cca48384eb820c42326058dc4aba1bdcf91d8b07fccc2800653c97be79bffeb3 591 Packages.gz
+ 6716500aded0c16d92fff993776aa7ed46a2081e968f69705ce0e26c73be28f3 668 Packages.bz2
+ 980be5b37261e68445ac41f09796ec95573c5104823c542b3c8c85181aabf02a 660 Packages.xz
