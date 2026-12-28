@@ -36,3 +36,22 @@ MD5sum: 1a4067e14c5c875c5e5b9d4dbe640adc
 SHA1: dacda246d6cc55d3ae6424af8f77283be121003a
 SHA256: 50f199594fbf2eca51e3b9915328f3485ea4d22af4a8ae8d1688a8ad706748fb
 
+Package: com.congthang.lenxuongxe
+Name: Lên xe & Xuống xe
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Description: Hai ứng dụng Lên xe và Xuống xe. Bấm biểu tượng là phát file âm thanh, bấm lại là tắt, không cần mở ứng dụng. Chọn file trong Cài đặt.
+Maintainer: Công Thắng Carplay
+Author: Công Thắng Carplay
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
+Installed-Size: 1477
+Icon: https://congthangbg.github.io/carplayauto/LenXe.png
+SileoDepiction: https://congthangbg.github.io/carplayauto/depiction-lenxe.json
+Tag: compatible_min::ios15.0, compatible_max::ios16.7
+Filename: debs/LenXe_XuongXe_1.1.0_rootless.deb
+Size: 1161852
+MD5sum: cde146967dd7c0e097beeef969a457aa
+SHA1: c76ed673eceef978f31470512ffd338f3aa7f48e
+SHA256: cb6afa1e4e10215070f0ca09a3d5cfc1773880941a4cf487c00b437f763f4019
+
