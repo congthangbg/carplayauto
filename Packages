@@ -9,16 +9,16 @@ Tag: compatible_min::ios15.0, compatible_max::ios16.7
 Icon: https://congthangbg.github.io/carplayauto/CydiaIcon.png
 SileoDepiction: https://congthangbg.github.io/carplayauto/depiction.json
 Architecture: iphoneos-arm64
-Version: 1.6.39-66
+Version: 1.6.39-72
 Installed-Size: 1192
 Conflicts: com.congthang.ralenh
 Replaces: com.congthang.ralenh
 Provides: com.congthang.ralenh
-Filename: debs/CarplayAuto_1.6.39-66_rootless.deb
-Size: 2056280
-MD5sum: c5c4dfaddb9dac7b30d12d1a093a882c
-SHA1: c194be8ffd50ec24666feafa70d6fdb541000537
-SHA256: da3e29f52f09006271121a79298ea43dec3aa97ec348949c020fbc5b34998975
+Filename: debs/CarplayAuto_1.6.39-72_rootless.deb
+Size: 2081448
+MD5sum: 7387d293168256adfd3b749201f1b87d
+SHA1: 549627b40cc71dad9ffcb927550745ad4f7c6613
+SHA256: 8a63d19467381c25bfce51129944a7a514a15b0a66c0de88bf59b83372c87565
 
 Package: com.hobang.carplay
 Name: Carplay Auto
