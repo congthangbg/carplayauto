@@ -6,14 +6,14 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Nguon cai dat Carplay Auto
-Date: Sat, 02 Jan 2027 06:35:49 GMT
+Date: Sat, 02 Jan 2027 11:00:07 GMT
 MD5Sum:
- 4d9facd34f39871f01b73ca7d3301f4d 2780 Packages
- 086366b14316be7bef6c140c1ea8aeba 1227 Packages.gz
- 879ccd236e6a2206ebfc5f9f0016f7d6 1377 Packages.bz2
- 8d246aafc2f45ee13757d802b1e8a963 1256 Packages.xz
+ c7bd10a43be0ba1f3a9cf3161152e13f 2780 Packages
+ bad7177622eea9ac8db479f350cac456 1223 Packages.gz
+ 305d865c82b8eaa659afb0b4329ba2b5 1383 Packages.bz2
+ 6f7aaa9fb31a2e4f87bcf994f6e4749f 1260 Packages.xz
 SHA256:
- 15063391b7c2aeab814b92620ab8d418a71f6e7b4a4e80f0f15faadcd80e1c67 2780 Packages
- fc852a3e658561c4e12088f703a7d776147ec30d195c635a195865488b50e7b2 1227 Packages.gz
- 28ce18e0dffa6beb21e19d1a230e96599f94d39ee64cedf4f313594aca907d1c 1377 Packages.bz2
- 2924640b9e30375d9a1c63dbbe1fa94d161617f84d8f0662dab03f501f013802 1256 Packages.xz
+ 5fdefcce0110d99da6fe06a97cfba8c81665ca4cd191196ffcc16203a9c397d6 2780 Packages
+ 149895d41ccc445514cc10226c3a07c518331217a1c1d23aa0f1d04511db8d56 1223 Packages.gz
+ 57029f7c98d232b59b7952f12d640387162ce30888eadd520ce13c07ab94e8ed 1383 Packages.bz2
+ 4a61c1b22672f6da3f3a03308d27c5e746cbac2b2fe04f3bbddc4ec3a27e12ec 1260 Packages.xz
